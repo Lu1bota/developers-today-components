@@ -34,7 +34,6 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-// Default Toast (по центру для документації)
 export const Default: Story = {
   args: {
     type: "info",
@@ -45,7 +44,6 @@ export const Default: Story = {
   },
 };
 
-// Success Toast (в правому нижньому куті)
 export const Success: Story = {
   args: {
     type: "success",
@@ -55,7 +53,6 @@ export const Success: Story = {
   },
 };
 
-// Error Toast
 export const Error: Story = {
   args: {
     type: "error",
@@ -65,7 +62,6 @@ export const Error: Story = {
   },
 };
 
-// Info Toast
 export const Info: Story = {
   args: {
     type: "info",
@@ -75,7 +71,6 @@ export const Info: Story = {
   },
 };
 
-// Warning Toast
 export const Warning: Story = {
   args: {
     type: "warning",
@@ -85,7 +80,6 @@ export const Warning: Story = {
   },
 };
 
-// Long Duration Toast
 export const LongDuration: Story = {
   args: {
     type: "info",
@@ -95,7 +89,6 @@ export const LongDuration: Story = {
   },
 };
 
-// No Auto-Dismiss
 export const NoAutoDismiss: Story = {
   args: {
     type: "info",
@@ -105,7 +98,6 @@ export const NoAutoDismiss: Story = {
   },
 };
 
-// Without Close Button
 export const WithoutCloseButton: Story = {
   args: {
     type: "success",
@@ -115,7 +107,6 @@ export const WithoutCloseButton: Story = {
   },
 };
 
-// Long Message
 export const LongMessage: Story = {
   args: {
     type: "info",
