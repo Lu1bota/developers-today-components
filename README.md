@@ -95,9 +95,9 @@ Stories: `src/stories/Input.stories.ts`
 
 Suggested screenshots for Input:
 
-- ![empty text input](/input/Screenshot_3.png) — empty text input
-- ![input with text value](/input/Screenshot_4.png) — input with text value
-- ![Password input with visibility toggled](/input/Screenshot_5.png) — Password input with visibility toggled
+- ![empty text input](screenshots/input/Screenshot_3.png) — empty text input
+- ![input with text value](screenshots/input/Screenshot_4.png) — input with text value
+- ![Password input with visibility toggled](screenshots/input/Screenshot_5.png) — Password input with visibility toggled
 
 ### Toast
 
@@ -120,8 +120,8 @@ Stories: `src/stories/Toast.stories.ts`
 
 Suggested screenshots for Toast:
 
-- ![Toast success](/toast/Screenshot_6.png) — Toast success
-- ![Toast manual dismiss](/toast/Screenshot_7.png) — Toast manual dismiss
+- ![Toast success](screenshots/toast/Screenshot_6.png) — Toast success
+- ![Toast manual dismiss](screenshots/toast/Screenshot_7.png) — Toast manual dismiss
 
 ### SidebarMenu
 
@@ -143,5 +143,5 @@ Stories: `src/stories/SidebarMenu.stories.ts` (kept as `.ts` per project prefere
 
 Suggested screenshots for SidebarMenu:
 
-- ![one-level menu open](/toast/Screenshot_8.png) — one-level menu open
-- ![nested menus expanded](/toast/Screenshot_9.png) — nested menus expanded
+- ![one-level menu open](screenshots/sidebar/Screenshot_8.png) — one-level menu open
+- ![nested menus expanded](screenshots/sidebar/Screenshot_9.png) — nested menus expanded
